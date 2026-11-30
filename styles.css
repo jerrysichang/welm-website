@@ -1255,7 +1255,8 @@ html:has(body.essay-page) {
 }
 
 .essay-layout .essay__body {
-  width: auto;
+  width: 100%;
+  max-width: 100%;
 }
 
 .essay-layout .essay-figure:not(.essay-figure--bleed) .essay-figure__box {
@@ -1268,9 +1269,24 @@ html:has(body.essay-page) {
 
 @media (max-width: 600px) {
   .essay-layout {
-    width: calc(100% - 2 * var(--container-padding));
+    width: 100%;
+    max-width: 100%;
+    padding-inline: var(--container-padding);
     margin-left: auto;
     margin-right: auto;
+  }
+
+  .essay-layout .essay__body {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .essay-layout .essay__body p,
+  .essay-layout .essay__body h2,
+  .essay-layout .essay__body h3,
+  .essay-layout .essay__body section {
+    width: 100%;
+    max-width: 100%;
   }
 
   .marks {
